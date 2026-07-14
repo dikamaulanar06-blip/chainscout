@@ -57,7 +57,7 @@ yarn dev
 
 Use the search bar to find specific chains or projects. Apply filters to narrow down results based on hosting provider, network type, or ecosystem.
 
-## Contributing
+## 0
 
 We welcome contributions to Chainscout! Here's how you can help:
 
@@ -78,7 +78,7 @@ We welcome contributions to Chainscout! Here's how you can help:
   "website": "https://chain-website.com",
   "explorers": [
     {
-      "url": "https://explorer-url.com",
+      "url": "https://0
       "hostedBy": "blockscout"
     }
   ],
@@ -90,7 +90,7 @@ We welcome contributions to Chainscout! Here's how you can help:
 ### Adding an Explorer to an Existing Chain
 
 1. Fork the repository and create a new branch for your addition.
-2. Open the file data/chains.json.
+2. Open the file data0
 3. Find the entry for the chain you want to update.
 4. Add a new object to the explorers array:
 ```json
